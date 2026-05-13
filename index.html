@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<!-- DEPLOY_DEBUG_V1 -->
+<html lang="pt-pt">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/logo.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edson Keith | Digital Architect & Creative</title>
+  <meta name="description" content="Portfolio de luxo de Edson Keith - Gestão de Redes Sociais, Programação, Design e Fotografia. Transformando visões em realidade digital premium." />
+  <link rel="stylesheet" href="./src/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="preloader">
+    <img src="/logo.png" alt="Loading..." class="loader-logo">
+  </div>
+
+  <!-- Custom Luxury Cursor -->
+  <div id="custom-cursor"></div>
+  <div id="custom-cursor-follower"></div>
+
+  <!-- SVG Filter for Background Removal -->
+  <svg style="position: absolute; width: 0; height: 0;">
+    <filter id="remove-black">
+      <feColorMatrix type="matrix" values="1 0 0 0 0
+                                           0 1 0 0 0
+                                           0 0 1 0 0
+                                           1 1 1 0 -1.5" />
+    </filter>
+  </svg>
+
+  <nav class="navbar">
+    <div class="logo">
+      <a href="/"><img src="/logo.png" alt="Edson Keith Logo" class="logo-img"></a>
+    </div>
+    <div class="nav-links" id="navLinks">
+      <img src="/logo.png" alt="Edson Keith Logo" class="mobile-menu-logo">
+      <a href="/" class="active">Início</a>
+      <a href="/sobre.html">Sobre Mim</a>
+      <a href="/servicos.html">Serviços</a>
+      <a href="/loja.html">Loja</a>
+      <a href="https://wa.me/351926004345" class="cta-nav">Bora Conversar?</a>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content reveal-item">
+        <span class="section-subtitle" id="dynamic-greeting">Arquitetura Digital & Criatividade</span>
+        <h1>Edson <span>Keith</span></h1>
+        <p class="hero-subtitle">Elevando marcas ao patamar de luxo através de design futurista, código impecável e narrativas visuais cinematográficas.</p>
+        <div class="hero-btns">
+          <a href="/servicos.html" class="btn-primary">Ver Serviços</a>
+          <a href="/sobre.html" class="btn-secondary">A Minha Jornada</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="image-wrapper-seamless">
+          <img src="/edson-portrait-definitivo.jpg" alt="Edson Keith Portrait" class="portrait-img">
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Stories (Engagement Layer) -->
+    <section class="brand-stories reveal-item">
+      <div class="stories-container">
+        <div class="story-circle active" data-story="web">
+          <div class="story-img"><img src="/prod-web.png" alt="Web"></div>
+          <span>Digital</span>
+        </div>
+        <div class="story-circle" data-story="social">
+          <div class="story-img"><img src="/prod-reels.png" alt="Social"></div>
+          <span>Social</span>
+        </div>
+        <div class="story-circle" data-story="design">
+          <div class="story-img"><img src="/prod-logo.png" alt="Design"></div>
+          <span>Design</span>
+        </div>
+        <div class="story-circle" data-story="vision">
+          <div class="story-img"><img src="/logo.png" alt="Vision"></div>
+          <span>Visão</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos">
+      <div class="section-header reveal-item">
+        <span class="section-subtitle">O Que Eu Faço</span>
+        <h2 class="section-title">Serviços de <span>Elite</span></h2>
+      </div>
+      
+      <div class="services-grid">
+        <div class="service-card reveal-item">
+          <div class="service-card-img-wrapper">
+            <img src="/prod-reels.png" alt="Social Media Management" class="service-card-img" loading="lazy">
+          </div>
+          <div class="service-card-content">
+            <div class="card-reactions">
+              <button class="react-btn" data-type="fire">🔥 <span class="count">0</span></button>
+              <button class="react-btn" data-type="diamond">💎 <span class="count">0</span></button>
+            </div>
+            <h3>Social Media</h3>
+            <p>Gestão estratégica que transforma seguidores em clientes fiéis. Conteúdo de alto impacto.</p>
+            <a href="/servicos.html#social" class="btn-text">Saber Mais →</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal-item">
+          <div class="service-card-img-wrapper">
+            <img src="/prod-web.png" alt="Web Development" class="service-card-img" loading="lazy">
+          </div>
+          <div class="service-card-content">
+            <div class="card-reactions">
+              <button class="react-btn" data-type="fire">🔥 <span class="count">0</span></button>
+              <button class="react-btn" data-type="diamond">💎 <span class="count">0</span></button>
+            </div>
+            <h3>Programação</h3>
+            <p>Aplicações e Websites de alta performance. Código limpo e focado em conversão.</p>
+            <a href="/servicos.html#web" class="btn-text">Saber Mais →</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal-item">
+          <div class="service-card-img-wrapper">
+            <img src="/prod-logo.png" alt="Graphic Design" class="service-card-img" loading="lazy">
+          </div>
+          <div class="service-card-content">
+            <div class="card-reactions">
+              <button class="react-btn" data-type="fire">🔥 <span class="count">0</span></button>
+              <button class="react-btn" data-type="diamond">💎 <span class="count">0</span></button>
+            </div>
+            <h3>Creative Design</h3>
+            <p>Identidade visual luxuosa. De logotipos a branding exclusivo para marcas de elite.</p>
+            <a href="/servicos.html#design" class="btn-text">Saber Mais →</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal-item">
+          <div class="service-card-img-wrapper">
+            <img src="/service-photo.png" alt="Visual Arts" class="service-card-img" loading="lazy">
+          </div>
+          <div class="service-card-content">
+            <div class="card-reactions">
+              <button class="react-btn" data-type="fire">🔥 <span class="count">0</span></button>
+              <button class="react-btn" data-type="diamond">💎 <span class="count">0</span></button>
+            </div>
+            <h3>Visual Arts</h3>
+            <p>Sessões fotográficas premium e videografia cinematográfica de alto nível.</p>
+            <a href="/servicos.html#photo" class="btn-text">Saber Mais →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Past Projects Section -->
+    <section id="projetos">
+      <div class="section-header reveal-item">
+        <span class="section-subtitle">Casos de Sucesso</span>
+        <h2 class="section-title">Projetos <span>Realizados</span></h2>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-showcase reveal-item">
+          <div class="project-image-stack">
+            <div class="main-project-img">
+              <img src="/shine-hero.png" alt="Shine & Cleanliness Desktop View" loading="lazy">
+            </div>
+            <div class="secondary-project-img">
+              <img src="/shine-mobile.png" alt="Shine & Cleanliness Mobile View" loading="lazy">
+            </div>
+          </div>
+          <div class="project-info-overlay">
+            <div class="project-tags">
+              <span>Web Development</span>
+              <span>Design System</span>
+              <span>Branding</span>
+            </div>
+            <h3>Shine & Cleanliness</h3>
+            <p>Um ecossistema digital completo para uma empresa de limpeza profissional. Design minimalista, focado em conversão e totalmente otimizado para dispositivos móveis.</p>
+            <div class="project-links">
+              <a href="https://shinecleanliness.com" target="_blank" class="btn-primary">Visitar Site</a>
+              <span class="project-year">2024</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-showcase reveal-item">
+          <div class="project-image-stack">
+            <div class="main-project-img">
+              <img src="/mm-hero.png" alt="MM Consulting Desktop View" loading="lazy" onerror="this.src='/prod-web.png'">
+            </div>
+            <div class="secondary-project-img">
+              <img src="/mm-mobile.png" alt="MM Consulting Mobile View" loading="lazy" onerror="this.src='/prod-reels.png'">
+            </div>
+          </div>
+          <div class="project-info-overlay">
+            <div class="project-tags">
+              <span>Web Design</span>
+              <span>UX/UI</span>
+              <span>Corporativo</span>
+            </div>
+            <h3>M Consultoria Fiscal e Jurídica</h3>
+            <p>Plataforma digital corporativa e sofisticada. Desenvolvida para transmitir confiança, autoridade e clareza nos serviços tributários e jurídicos oferecidos, com um design responsivo e de alta performance.</p>
+            <div class="project-links">
+              <a href="https://www.mmconsulting.pt" target="_blank" class="btn-primary">Visitar Site</a>
+              <span class="project-year">2026</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testemunhos">
+      <div class="section-header reveal-item">
+        <span class="section-subtitle">O Que Dizem de Mim</span>
+        <h2 class="section-title">Depoimentos de <span>Impacto</span></h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal-item">
+          <div class="testimonial-content">
+            <p>"Edson Keith revolucionou nossa presença online! Sua gestão estratégica das redes sociais e a criação de conteúdos impactantes elevaram nosso engajamento e impulsionaram significativamente nossos serviços."</p>
+          </div>
+          <div class="testimonial-author">
+            <h4>Dr. Inguialdo Espírito Santo</h4>
+            <span>Presidente da ADEP - Apoio ao Imigrante</span>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal-item">
+          <div class="testimonial-content">
+            <p>"O meu novo website é simplesmente incrível! Superou todas as expectativas, refletindo com perfeição a essência do CBA - Chá de Beleza Afro. Cada detalhe foi pensado com criatividade e profissionalismo, tornando a experiência envolvente e inspiradora."</p>
+          </div>
+          <div class="testimonial-author">
+            <h4>Neusa Sousa</h4>
+            <span>Jornalista, CEO do CBA - Chá de Beleza Afro</span>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal-item">
+          <div class="testimonial-content">
+            <p>"Trabalhei com o Edson aquando da divulgação do meu evento no mês de Março, foi uma experiência positiva, não conhecia o trabalho dele mas decidi arriscar. O Edson é um profissional com uma visão inovadora e pragmática da situação, foi rápido a apresentar-me as soluções logo no primeiro contato, percebeu o que eu estava à procura, as necessidades da organização e as prioridades, o que me deixou bastante tranquila e pude focar-me noutras tarefas. Outro detalhe importante, o Edson deu-nos muitas ideias para a divulgação e não só, achei extremamente importante tendo em conta que estávamos foçadas em muitas questões referentes ao evento. Gostei dos trabalhos que nos entregou com muitíssima brevidade, muito, muito rapido. Tecnicamente sou exigente e não tive necessidade de pedir muitas alterações as artes e os vídeos apresentados. No final, apresentou-nos o registo do evento em vídeos e fotografias capatadas, tinham bom gosto e criatividade. Se houver outra oportunidade, voltarei a contratar os serviços do Edson Keiht e recomenda."</p>
+          </div>
+          <div class="testimonial-author">
+            <h4>Sollange Almada Binhã</h4>
+            <span>Empreendedora</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Process Section - INNOVATION -->
+    <section class="process-section reveal-item">
+      <div class="section-header">
+        <span class="section-subtitle">Metodologia de Elite</span>
+        <h2 class="section-title">A Minha <span>Arte</span></h2>
+      </div>
+      <div class="process-grid">
+        <div class="process-step">
+          <div class="step-number">01</div>
+          <h3>Visão Estratégica</h3>
+          <p>Mergulho profundo na essência da marca para definir um rumo que não apenas segue tendências, mas as cria.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-number">02</div>
+          <h3>Artesanato Digital</h3>
+          <p>Cada pixel é esculpido com precisão. Nada é aleatório; tudo serve um propósito de luxo e conversão.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-number">03</div>
+          <h3>Entrega de Impacto</h3>
+          <p>O resultado é um ecossistema digital que respira autoridade, atraindo os clientes certos com a mensagem certa.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="contact-container reveal-item" style="text-align: center;">
+      <span class="section-subtitle">Pronto para o Próximo Nível?</span>
+      <h2>Vamos Criar algo <span>Lendário</span>.</h2>
+      <p style="margin-bottom: 4rem; color: var(--secondary-text); font-size: 1.2rem;">Tens uma ideia? Eu tenho as ferramentas e o toque de mestre para a tornar real.</p>
+      <a href="https://wa.me/351926004345" class="whatsapp-card">
+        Falar no WhatsApp
+      </a>
+      <div class="contact-image reveal-item" style="position: relative; display: inline-block;">
+        <video id="edsonVideo" src="/video edson.mp4" autoplay loop muted playsinline style="max-width: 100%; height: auto; border-radius: 20px; margin-top: 4rem; border: 1px solid var(--glass-border);"></video>
+        <button id="muteToggleBtn" style="position: absolute; bottom: 20px; right: 20px; padding: 12px 24px; border-radius: 50px; background: rgba(10, 10, 10, 0.7); color: white; border: 1px solid rgba(255, 215, 0, 0.3); cursor: pointer; display: flex; align-items: center; gap: 10px; z-index: 10; backdrop-filter: blur(10px); font-family: inherit; font-size: 0.9rem; transition: all 0.3s ease;">
+          <svg id="muteIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <line x1="23" y1="9" x2="17" y2="15"></line>
+            <line x1="17" y1="9" x2="23" y2="15"></line>
+          </svg>
+          <span id="muteText">Ligar Som</span>
+        </button>
+      </div>
+      
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 EDSON KEITH — DIGITAL ATELIER. TODOS OS DIREITOS RESERVADOS.</p>
+  </footer>
+
+  <!-- Digital Concierge -->
+  <div id="concierge-trigger" class="reveal-item">
+    <div class="concierge-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+      </svg>
+    </div>
+    <span class="concierge-label">Concierge</span>
+  </div>
+
+  <div id="concierge-overlay">
+    <div class="concierge-content">
+      <button class="concierge-close">&times;</button>
+      <div class="concierge-header">
+        <span class="section-subtitle">Brand Assistant</span>
+        <h2>Como posso elevar a tua <span>Visão</span>?</h2>
+      </div>
+      <div class="concierge-options">
+        <button class="concierge-opt" data-target="#servicos">Quero um Website de Elite</button>
+        <button class="concierge-opt" data-target="#servicos">Preciso de Impacto nas Redes</button>
+        <button class="concierge-opt" data-target="#contacto">Procuro Identidade Visual</button>
+        <button class="concierge-opt" data-target="#contacto">Quero marcar uma Reunião</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

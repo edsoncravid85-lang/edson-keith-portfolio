@@ -1,0 +1,11 @@
+Version: Edson Keith V1
+Date: 2026-05-08
+Status: High-Performance Luxury Portfolio
+Features: 
+- Obsidian & Gold Design
+- Custom Luxury Cursor
+- Preloader
+- Magnetic Buttons
+- 3D Hero Parallax
+- Original Photo Integration
+- Fast-Loading Animations

@@ -1,0 +1,13 @@
+{
+  "hosting": {
+    "site": "edson-keith-official",
+    "public": "dist",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "cleanUrls": true,
+    "trailingSlash": false
+  }
+}
